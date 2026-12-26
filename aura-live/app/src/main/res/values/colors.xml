@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_top">#EEF1FB</color>
+    <color name="bg_bottom">#DCE3F6</color>
+    <color name="surface">#F7F9FF</color>
+    <color name="surface_high">#FFFFFF</color>
+    <color name="slate">#2B3350</color>
+    <color name="text_primary">#2B3350</color>
+    <color name="text_secondary">#6F7894</color>
+    <color name="text_muted">#8A93AD</color>
+    <color name="clay_white">#F8FAFF</color>
+    <color name="clay_user">#CFE6FF</color>
+    <color name="clay_pink">#F7C9DD</color>
+    <color name="clay_sky">#BFE3FF</color>
+    <color name="clay_violet">#D3C8FF</color>
+    <color name="chip_running">#FFE7A8</color>
+    <color name="chip_ok">#C8F3D4</color>
+    <color name="chip_fail">#FFC9D4</color>
+    <color name="cyan">#5AD7F5</color>
+    <color name="blue">#5B7CFA</color>
+    <color name="indigo">#7C8CFF</color>
+    <color name="amber">#D89A3C</color>
+    <color name="red">#D9526B</color>
+    <color name="green">#3E9E6B</color>
+    <color name="scrim">#66070A16</color>
+    <color name="transparent">#00000000</color>
+    <color name="icon_bg">#EEF1FB</color>
+    <color name="stroke_soft">#1A2B3350</color>
+</resources>

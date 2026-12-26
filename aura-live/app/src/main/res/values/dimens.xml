@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_pad">20dp</dimen>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="sheet_radius">28dp</dimen>
+    <dimen name="control_size">78dp</dimen>
+    <dimen name="control_ring">102dp</dimen>
+    <dimen name="control_stage">128dp</dimen>
+    <dimen name="small_control">52dp</dimen>
+    <dimen name="text_title">22sp</dimen>
+    <dimen name="text_heading">18sp</dimen>
+    <dimen name="text_body">15sp</dimen>
+    <dimen name="text_small">13sp</dimen>
+    <dimen name="text_caption">11sp</dimen>
+    <dimen name="text_micro">9sp</dimen>
+</resources>
